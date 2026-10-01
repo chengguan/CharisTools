@@ -1,6 +1,6 @@
 # CharisRemote Privacy Statement
 
-Effective: 8 September 2026  
+Effective: 1 October 2026  
 Applies to the CharisRemote app on iPhone and iPad.
 
 ## Who can see what you do
@@ -9,7 +9,7 @@ Applies to the CharisRemote app on iPhone and iPad.
 
 ## What the app does on your network
 
-CharisRemote finds and controls your Android TV / Google TV using that device's own remote-control protocol:
+CharisRemote finds and controls TVs that pair with a phone over Wi-Fi by showing a code on the TV screen, using that device's own remote-control protocol:
 
 - **Finding your TV** uses Bonjour, a standard local-network discovery protocol. This never touches the internet.
 - **Pairing** exchanges a security certificate and a one-time code shown on your TV, over an encrypted (TLS) connection. CharisRemote refuses to connect to anything outside your local network, and never connects over cellular data.

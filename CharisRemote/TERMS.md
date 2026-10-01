@@ -1,12 +1,12 @@
 # CharisRemote Terms of Service
 
-Effective: 8 September 2026
+Effective: 1 October 2026
 
 CharisRemote is published by Cheng Guan Teo, trading as CharisTools. By downloading or using CharisRemote, you agree to these terms.
 
 ## What CharisRemote is
 
-CharisRemote is a remote control for Android TV / Google TV devices, speaking those devices' own local remote-control protocol directly over your Wi-Fi network. It is an independent app, **not affiliated with, endorsed by, or sponsored by Google LLC or any TV manufacturer**. Android, Google TV, and related marks are trademarks of Google LLC. Any TV brand named in the app is used only to describe compatibility and belongs to its respective owner.
+CharisRemote is a remote control for TVs that pair with a phone over Wi-Fi by showing a code on the TV screen. It speaks that TV's local remote-control protocol directly over your network. It is an independent app, **not affiliated with, endorsed by, or sponsored by Google LLC or any TV manufacturer**. Android, Google TV, and related marks are trademarks of Google LLC. Any TV brand named in the app is used only to describe compatibility and belongs to its respective owner.
 
 ## License
 
@@ -26,7 +26,7 @@ Purchases are processed by Apple. Billing, receipts, and refund requests are han
 
 CharisRemote is provided **"as is"** and **"as available"**, without warranty of any kind, express or implied, including merchantability, fitness for a particular purpose, and non-infringement.
 
-Compatibility with any specific TV, firmware version, or network configuration isn't guaranteed — the Android TV / Google TV remote protocol is not an Apple-reviewed or Google-guaranteed integration, and TV manufacturers can change behavior in ways outside our control.
+Compatibility with any specific TV, firmware version, or network configuration isn't guaranteed — the remote protocol CharisRemote speaks is not an Apple-reviewed or manufacturer-guaranteed integration, and TV manufacturers can change behavior in ways outside our control.
 
 ## No liability
 

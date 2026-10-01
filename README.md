@@ -17,7 +17,7 @@ Free, local, account-free PDF editor for iPhone and iPad. Add text, shapes, and 
 
 ### [CharisRemote](CharisRemote/)
 
-Remote control for Android TV / Google TV on iPhone and iPad. No cloud, no account, no ads — pairs directly with your TV over your own Wi-Fi. Free core remote forever; a one-time purchase unlocks touchpad and shortcuts.
+Remote control for your smart TV on iPhone and iPad. No cloud, no account, no ads — pairs directly with your TV over your own Wi-Fi. Free core remote forever; a one-time purchase unlocks touchpad and shortcuts.
 
 - [Privacy Statement](CharisRemote/PRIVACY.md)
 - [Terms of Service](CharisRemote/TERMS.md)
