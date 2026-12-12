@@ -20,10 +20,10 @@ CharisRemote finds and controls TVs that pair with a phone over Wi-Fi by showing
 Everything is stored **only on your device**:
 
 - Your device's pairing identity (a key pair proving to your TV it's still the same app — not personal information, and never synced to iCloud)
-- Your saved TVs (name, network address, last-connected time), your shortcut row, and your appearance setting
+- Your saved TVs (name, network address, last-connected time), and your appearance setting
 - A short, bounded diagnostic log of recent connection failures (at most 20 entries), limited to a fixed generic description — never your TV's name, network address, or anything you typed. It's only shared if you explicitly select entries and use the Share sheet yourself.
 
-Deleting the app removes your saved TVs, shortcuts, and diagnostic log. Your device's pairing identity, like other iOS Keychain items, can outlive an app deletion — unpair CharisRemote from the TV's own settings (Settings → Remote & accessories → the paired phone → forget/unlink; wording varies by TV) to remove it from the TV's side.
+Deleting the app removes your saved TVs and diagnostic log. Your device's pairing identity, like other iOS Keychain items, can outlive an app deletion — unpair CharisRemote from the TV's own settings (Settings → Remote & accessories → the paired phone → forget/unlink; wording varies by TV) to remove it from the TV's side.
 
 The "Feedback & bug reports" link in Settings opens a webpage in your browser — the app doesn't send anything on its own when you tap it.
 

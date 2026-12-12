@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url><loc>https://chengguan.github.io/CharisTools/</loc></url>
   <url><loc>https://chengguan.github.io/CharisTools/CharisPDF/</loc></url>
   <url><loc>https://chengguan.github.io/CharisTools/PRIVACY.html</loc></url>
   <url><loc>https://chengguan.github.io/CharisTools/DISCLAIMER.html</loc></url>
-  <url><loc>https://chengguan.github.io/CharisTools/CharisRemote/</loc></url>
+  <url>
+    <loc>https://chengguan.github.io/CharisTools/CharisRemote/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://chengguan.github.io/CharisTools/CharisRemote/assets/demo-poster.jpg</video:thumbnail_loc>
+      <video:title>CharisRemote in 15 seconds</video:title>
+      <video:description>Pair with the code on your TV, type a search with the iPhone keyboard, and swipe the touchpad to browse.</video:description>
+      <video:content_loc>https://chengguan.github.io/CharisTools/CharisRemote/assets/demo-15s.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+    </video:video>
+  </url>
   <url><loc>https://chengguan.github.io/CharisTools/CharisRemote/PRIVACY.html</loc></url>
   <url><loc>https://chengguan.github.io/CharisTools/CharisRemote/TERMS.html</loc></url>
 </urlset>

@@ -14,7 +14,7 @@ You get a personal, non-exclusive, non-transferable, revocable license to instal
 
 ## Free use and the one-time unlock
 
-The core remote (power, D-pad, volume, mute, play/pause, basic typing) is free to use, including after any trial period ends. A one-time, non-consumable in-app purchase unlocks additional features (currently: touchpad and custom app shortcuts) — a single payment, not a subscription.
+The core remote (power, D-pad, volume, mute, play/pause, basic typing) is free to use, including after any trial period ends. A one-time, non-consumable in-app purchase unlocks additional features (currently: the touchpad) — a single payment, not a subscription.
 
 Purchases are processed by Apple. Billing, receipts, and refund requests are handled by Apple under Apple's own Media Services Terms and refund policies — we don't process payments or issue refunds ourselves. Use "Restore Purchases" in Settings to restore a purchase already made on your Apple ID.
 
